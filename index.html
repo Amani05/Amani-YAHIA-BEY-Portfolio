@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amani Yahia Bey — Data Analyst & IA Portfolio</title>
+    <meta name="description" content="Portfolio de Amani Yahia Bey — Data Analyste, spécialisée en Machine Learning, Python, SQL et visualisation de données.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>AYB<span class="logo-bracket"> /&gt;</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">À propos</a></li>
+                <li><a href="#experience" class="nav-link">Expérience</a></li>
+                <li><a href="#skills" class="nav-link">Compétences</a></li>
+                <li><a href="#projects" class="nav-link">Projets</a></li>
+                <li><a href="#education" class="nav-link">Formation</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge animate-on-scroll">
+                <span class="badge-dot"></span>
+                Disponible à partir de Septembre 2026
+            </div>
+            <h1 class="hero-title animate-on-scroll">
+                <span class="hero-greeting">Bonjour, je suis</span>
+                <span class="hero-name">Amani Yahia Bey</span>
+                <span class="hero-role" id="typed-text"></span>
+                <span class="cursor">|</span>
+            </h1>
+            <p class="hero-description animate-on-scroll">
+                Étudiante en Master 2 Data & IA · Data Analyste en alternance chez 
+                <span class="highlight">Crédit Agricole Personal Finance & Mobility</span> · Passionnée par l'analyse, 
+                l'analyse prédictive, le Machine Learning et la visualisation de données.
+            </p>
+            <div class="hero-actions animate-on-scroll">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-envelope"></i> Me contacter
+                </a>
+                <a href="#projects" class="btn btn-outline">
+                    <i class="fas fa-rocket"></i> Voir mes projets
+                </a>
+            </div>
+            <div class="hero-stats animate-on-scroll">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="9">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Projets réalisés</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="30">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Temps de reporting réduit</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual animate-on-scroll">
+            <div class="hero-avatar-wrapper">
+                <div class="avatar-glow"></div>
+                <div class="avatar-ring"></div>
+                <img src="amani.jpg" alt="Amani Yahia Bey" class="hero-avatar">
+            </div>
+            <div class="floating-badge badge-python"><i class="fab fa-python"></i> Python</div>
+            <div class="floating-badge badge-sql"><i class="fas fa-database"></i> SQL</div>
+            <div class="floating-badge badge-ml"><i class="fas fa-brain"></i> ML</div>
+            <div class="floating-badge badge-bi"><i class="fas fa-chart-bar"></i> BI</div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Défiler vers le bas</span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-user"></i> À propos</span>
+                <h2 class="section-title">Me découvrir</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text animate-on-scroll">
+                    <p>
+                        Étudiante en <strong>Master 2 Data & Intelligence Artificielle</strong> à l'Université 
+                        Catholique de Lille, je suis actuellement en alternance en tant que 
+                        <strong>Data Analyste</strong> au sein du <strong>Crédit Agricole Personal Finance & Mobility</strong>, 
+                        dans le département Risque Opérationnel et Contrôle Permanent.
+                    </p>
+                    <p>
+                        Mon parcours m'a permis de développer une expertise solide en 
+                        <strong>analyse de données</strong>, <strong>Machine Learning</strong> et 
+                        <strong>visualisation</strong>. J'ai contribué à automatiser des dashboards QlikSense, 
+                        à améliorer la qualité des données et à réduire le temps de reporting de 30%.
+                    </p>
+                    <p>
+                        Je recherche un <strong>CDI à partir de septembre 2026</strong> dans le domaine 
+                        de la Data, où je pourrai contribuer à des projets innovants et à forte valeur ajoutée.
+                    </p>
+                    <div class="about-info-cards">
+                        <div class="info-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="info-label">Localisation</span>
+                                <span class="info-value">Hauts-de-France et Île-de-France</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-language"></i>
+                            <div>
+                                <span class="info-label">Langues</span>
+                                <span class="info-value">Français & Anglais (Bilingue)</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <span class="info-label">Formation</span>
+                                <span class="info-value">Master 2 Data & IA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-interests animate-on-scroll">
+                    <h3>Centres d'intérêt</h3>
+                    <div class="interests-grid">
+                        <div class="interest-item">
+                            <div class="interest-icon"><i class="fas fa-robot"></i></div>
+                            <span>Veille IA & Data</span>
+                        </div>
+                        <div class="interest-item">
+                            <div class="interest-icon"><i class="fas fa-cogs"></i></div>
+                            <span>Automatisation</span>
+                        </div>
+                        <div class="interest-item">
+                            <div class="interest-icon"><i class="fas fa-plane"></i></div>
+                            <span>Voyage</span>
+                        </div>
+                        <div class="interest-item">
+                            <div class="interest-icon"><i class="fas fa-camera"></i></div>
+                            <span>Photographie</span>
+                        </div>
+                        <div class="interest-item">
+                            <div class="interest-icon"><i class="fas fa-hands-helping"></i></div>
+                            <span>Bénévolat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-briefcase"></i> Parcours</span>
+                <h2 class="section-title">Expérience Professionnelle</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot">
+                        <div class="dot-pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-title">Data Analyste en alternance</h3>
+                                <p class="timeline-subtitle">Risque Opérationnel & Contrôle Permanent</p>
+                            </div>
+                            <span class="timeline-date">
+                                <i class="fas fa-calendar-alt"></i> Sept. 2024 — Sept. 2026
+                            </span>
+                        </div>
+                        <div class="timeline-company">
+                            <i class="fas fa-building"></i> Crédit Agricole Personal Finance & Mobility · Lille, France
+                        </div>
+                        <ul class="timeline-list">
+                            <li>
+                                <i class="fas fa-chart-line"></i>
+                                Développé et automatisé des dashboards <strong>QlikSense</strong> pour le suivi du Risque Opérationnel
+                            </li>
+                            <li>
+                                <i class="fas fa-shield-alt"></i>
+                                Analysé et contrôlé la qualité des données avec mise en place de mesures correctives
+                            </li>
+                            <li>
+                                <i class="fas fa-book"></i>
+                                Mis en place des guides pour accompagner la conduite du changement
+                            </li>
+                            <li>
+                                <i class="fas fa-balance-scale"></i>
+                                Réalisé la réconciliation Risque / Contrôle sur différents périmètres
+                            </li>
+                            <li>
+                                <i class="fas fa-tachometer-alt"></i>
+                                <strong>Réduction de 30%</strong> du temps de génération des rapports grâce à l'automatisation
+                            </li>
+                            <li>
+                                <i class="fas fa-eye"></i>
+                                Veille Intelligence Artificielle et VBP
+                            </li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">QlikSense</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">VBP</span>
+                            <span class="tag">Data Quality</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-title">Stage Data Analyste</h3>
+                                <p class="timeline-subtitle">Analyse financière</p>
+                            </div>
+                            <span class="timeline-date">
+                                <i class="fas fa-calendar-alt"></i> Déc. 2022 — Jan. 2023
+                            </span>
+                        </div>
+                        <div class="timeline-company">
+                            <i class="fas fa-building"></i> Algérienne des Eaux · Batna, Algérie
+                        </div>
+                        <ul class="timeline-list">
+                            <li>
+                                <i class="fas fa-coins"></i>
+                                Manipulation et analyse des données financières
+                            </li>
+                            <li>
+                                <i class="fas fa-tools"></i>
+                                Utilisation de logiciels spécialisés pour extraire et gérer des données
+                            </li>
+                            <li>
+                                <i class="fas fa-file-alt"></i>
+                                Conception de rapports périodiques pour le suivi des performances
+                            </li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Excel</span>
+                            <span class="tag">Analyse financière</span>
+                            <span class="tag">Reporting</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-code"></i> Expertise</span>
+                <h2 class="section-title">Compétences Techniques</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category animate-on-scroll">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrapper gradient-1">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Langages & Programmation</h3>
+                    </div>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fab fa-python"></i> Python</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-1" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-database"></i> SQL</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-1" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-chart-area"></i> R</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-1" data-width="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-chart-bar"></i> SAS</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-1" data-width="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category animate-on-scroll">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrapper gradient-2">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h3>Visualisation & BI</h3>
+                    </div>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-chart-bar"></i> QlikSense</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-2" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-chart-line"></i> Power BI</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-2" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-table"></i> Excel avancé</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-2" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-flask"></i> Dataiku</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-2" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category animate-on-scroll">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrapper gradient-3">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Machine Learning & IA</h3>
+                    </div>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-robot"></i> LLM & IA Générative</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-3" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-comment-dots"></i> NLP</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-3" data-width="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-project-diagram"></i> Classification & Clustering</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-3" data-width="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category animate-on-scroll">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrapper gradient-4">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3>Base de Données</h3>
+                    </div>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-database"></i> MySQL</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-4" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span><i class="fas fa-database"></i> PostgreSQL</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill gradient-4" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="soft-skills animate-on-scroll">
+                <h3 class="soft-skills-title">Compétences Générales</h3>
+                <div class="soft-skills-grid">
+                    <div class="soft-skill-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <span>Autonomie & initiative</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-puzzle-piece"></i>
+                        <span>Résolution de problèmes</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-users"></i>
+                        <span>Travail en équipe</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-tasks"></i>
+                        <span>Rigueur & organisation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-rocket"></i> Réalisations</span>
+                <h2 class="section-title">Projets</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Project Filter Tabs -->
+            <div class="project-filters animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="academic">Académiques</button>
+                <button class="filter-btn" data-filter="pro">Professionnels</button>
+                <button class="filter-btn" data-filter="research">Recherche</button>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Project 01 — 2025-2026 -->
+                <div class="project-card animate-on-scroll" data-category="research">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon gradient-icon-3">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <div class="project-number">01</div>
+                    <h3 class="project-title">Détection d'anomalies avec XAI</h3>
+                    <p class="project-type">Projet de recherche M2 · 2025–2026</p>
+                    <p class="project-description">
+                        Analyse de données e-commerce pour repérer des situations inhabituelles. 
+                        Création d'alertes et explication des résultats via l'IA explicable (XAI) 
+                        pour une prise de décision plus claire.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Dataiku</span>
+                        <span class="tool-tag"><i class="fab fa-python"></i> Python</span>
+                        <span class="tool-tag">XAI</span>
+                        <span class="tool-tag">ML</span>
+                    </div>
+                    <div class="project-result">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Alertes compréhensibles pour aide à la décision</span>
+                    </div>
+                </div>
+
+                <!-- Project 02 — 2025-2026 -->
+                <div class="project-card animate-on-scroll" data-category="academic">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon gradient-icon-2">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="project-number">02</div>
+                    <h3 class="project-title">Prédiction de séries temporelles</h3>
+                    <p class="project-type">Projet ML · 2025–2026</p>
+                    <p class="project-description">
+                        Développement de modèles de prédiction sur des données temporelles. 
+                        Comparaison de plusieurs approches : RNN, LSTM et SARIMA.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag"><i class="fab fa-python"></i> Python</span>
+                        <span class="tool-tag">RNN</span>
+                        <span class="tool-tag">LSTM</span>
+                        <span class="tool-tag">SARIMA</span>
+                    </div>
+                    <div class="project-result">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Comparaison multi-modèles sur données temporelles</span>
+                    </div>
+                </div>
+
+                <!-- Project 03 — 2025-2026 -->
+                <div class="project-card animate-on-scroll" data-category="academic">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon gradient-icon-4">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <div class="project-number">03</div>
+                    <h3 class="project-title">Série de TP Big Data</h3>
+                    <p class="project-type">Big Data · 2025–2026</p>
+                    <p class="project-description">
+                        Travaux pratiques autour de l'environnement Big Data : Databricks, Spark, 
+                        TensorFlow, PyTorch et MLflow. Traitement et ML distribués.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Databricks</span>
+                        <span class="tool-tag">Spark</span>
+                        <span class="tool-tag">TensorFlow</span>
+                        <span class="tool-tag">PyTorch</span>
+                        <span class="tool-tag">MLflow</span>
+                    </div>
+                    <div class="project-result">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Maîtrise des outils Big Data &amp; ML distribués</span>
+                    </div>
+                </div>
+
+                <!-- Project 04 — 2024-2026 (Pro) -->
+                <div class="project-card animate-on-scroll" data-category="pro">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon gradient-icon-4">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <div class="project-number">04</div>
+                    <h3 class="project-title">Dashboards Risque Opérationnel</h3>
+                    <p class="project-type">Projet Pro — CA Personal Finance &amp; Mobility · 2024–2026</p>
+                    <p class="project-description">
+                        Développement et automatisation de dashboards QlikSense pour le suivi 
+                        du Risque Opérationnel, améliorant la lisibilité et la rapidité de reporting.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag">QlikSense</span>
+                        <span class="tool-tag">SQL</span>
+                        <span class="tool-tag">Python</span>
+                        <span class="tool-tag">VBP</span>
+                    </div>
+                    <div class="project-result">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Réduction de 30% du temps de reporting</span>
+                    </div>
+                </div>
+
+                <!-- Project 05 — 2024-2025 -->
+                <div class="project-card animate-on-scroll" data-category="academic">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon gradient-icon-1">
+                        <i class="fas fa-file-medical-alt"></i>
+                    </div>
+                    <div class="project-number">05</div>
+                    <h3 class="project-title">Veille scientifique automatisée</h3>
+                    <p class="project-type">Projet M1 · 2024–2025</p>
+                    <p class="project-description">
+                        Pipeline Python pour interroger OpenAlex &amp; CrossRef API, structurer les données 
+                        de publications sur le deep learning en imagerie médicale et visualiser dans Power BI.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag"><i class="fab fa-python"></i> Python</span>
+                        <span class="tool-tag">OpenAlex API</span>
+                        <span class="tool-tag">CrossRef API</span>
+                        <span class="tool-tag">Power BI</span>
+                    </div>
+                    <div class="project-result">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Pipeline complet de collecte à la visualisation</span>
+                    </div>
+                </div>
+
+                <!-- Project 06 — 2024-2025 -->
+                <div class="project-card animate-on-scroll" data-category="academic">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon gradient-icon-2">
+                        <i class="fab fa-spotify"></i>
+                    </div>
+                    <div class="project-number">06</div>
+                    <h3 class="project-title">Réseau de collaborations Spotify</h3>
+                    <p class="project-type">Projet M1 · 2024–2025</p>
+                    <p class="project-description">
+                        Analyse des relations et collaborations entre artistes à partir de données Spotify. 
+                        Exploration, structuration et visualisation des données du réseau.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag"><i class="fas fa-chart-area"></i> R</span>
+                        <span class="tool-tag">Analyse de réseau</span>
+                        <span class="tool-tag">Visualisation</span>
+                    </div>
+                    <div class="project-result">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Cartographie des collaborations artistiques</span>
+                    </div>
+                </div>
+
+                <!-- Project 07 — 2023-2024 -->
+                <div class="project-card animate-on-scroll" data-category="academic">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon gradient-icon-3">
+                        <i class="fab fa-google-play"></i>
+                    </div>
+                    <div class="project-number">07</div>
+                    <h3 class="project-title">Analyse prédictive Play Store</h3>
+                    <p class="project-type">Projet L3 · 2023–2024</p>
+                    <p class="project-description">
+                        Collecte et préparation des données d'applications mobiles du Play Store. 
+                        Modèle d'estimation du prix des applications et analyse des résultats.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag"><i class="fab fa-python"></i> Python</span>
+                        <span class="tool-tag">Scikit-learn</span>
+                        <span class="tool-tag">Matplotlib</span>
+                        <span class="tool-tag">ML</span>
+                    </div>
+                    <div class="project-result">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Recommandations data-driven à partir des résultats</span>
+                    </div>
+                </div>
+
+                <!-- Project 08 — 2023-2024 -->
+                <div class="project-card animate-on-scroll" data-category="academic">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon gradient-icon-1">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <div class="project-number">08</div>
+                    <h3 class="project-title">Prédiction des prix des PC portables</h3>
+                    <p class="project-type">Projet Data Science · 2023–2024</p>
+                    <p class="project-description">
+                        Développement de modèles de Machine Learning (régression) pour prédire 
+                        le prix des ordinateurs portables via l'ajustement multi-modèles.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag"><i class="fab fa-python"></i> Python</span>
+                        <span class="tool-tag">Pandas</span>
+                        <span class="tool-tag">Scikit-learn</span>
+                        <span class="tool-tag">Matplotlib</span>
+                    </div>
+                    <div class="project-result">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Optimisation des prédictions par ajustement multi-modèles</span>
+                    </div>
+                </div>
+
+                <!-- Project 09 — 2021-2023 -->
+                <div class="project-card animate-on-scroll" data-category="academic">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon gradient-icon-3">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="project-number">09</div>
+                    <h3 class="project-title">Application de Prédiction des prix</h3>
+                    <p class="project-type">Projet Fin d'Étude · 2021–2023</p>
+                    <p class="project-description">
+                        Système intelligent basé sur la classification supervisée/non supervisée 
+                        et visualisations interactives Power BI.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag"><i class="fas fa-chart-bar"></i> Power BI</span>
+                        <span class="tool-tag"><i class="fab fa-python"></i> Python</span>
+                        <span class="tool-tag">ML</span>
+                    </div>
+                    <div class="project-result">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Visualisations interactives pour meilleure compréhension</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section certifications">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-certificate"></i> Validations</span>
+                <h2 class="section-title">Certifications</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="certifications-grid">
+                <div class="cert-card animate-on-scroll">
+                    <div class="cert-icon"><i class="fab fa-google"></i></div>
+                    <div class="cert-content">
+                        <h3>Google Ads Certification</h3>
+                        <p>Certification officielle Google en publicité digitale et campagnes Ads.</p>
+                    </div>
+                    <div class="cert-badge"><i class="fas fa-check-circle"></i> Certifié</div>
+                </div>
+                <div class="cert-card animate-on-scroll">
+                    <div class="cert-icon"><i class="fab fa-google"></i></div>
+                    <div class="cert-content">
+                        <h3>Google Analytics Certification</h3>
+                        <p>Certification officielle Google en analyse de données web et reporting.</p>
+                    </div>
+                    <div class="cert-badge"><i class="fas fa-check-circle"></i> Certifié</div>
+                </div>
+                <div class="cert-card animate-on-scroll">
+                    <div class="cert-icon"><i class="fas fa-language"></i></div>
+                    <div class="cert-content">
+                        <h3>TOEIC</h3>
+                        <p>Test of English for International Communication — certification d'anglais professionnel.</p>
+                    </div>
+                    <div class="cert-badge"><i class="fas fa-check-circle"></i> Certifié</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-graduation-cap"></i> Parcours académique</span>
+                <h2 class="section-title">Formation</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="education-grid">
+                <div class="education-card animate-on-scroll">
+                    <div class="edu-year">2024 — 2026</div>
+                    <div class="edu-content">
+                        <div class="edu-badge current">En cours</div>
+                        <h3>Master en Data & IA</h3>
+                        <p class="edu-school"><i class="fas fa-university"></i> Université Catholique de Lille</p>
+                        <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Lille, France</p>
+                    </div>
+                </div>
+                <div class="education-card animate-on-scroll">
+                    <div class="edu-year">2023 — 2024</div>
+                    <div class="edu-content">
+                        <h3>Licence en Science Numérique</h3>
+                        <p class="edu-school"><i class="fas fa-university"></i> Université Catholique de Lille</p>
+                        <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Lille, France</p>
+                    </div>
+                </div>
+                <div class="education-card animate-on-scroll">
+                    <div class="edu-year">2021 — 2023</div>
+                    <div class="edu-content">
+                        <h3>Master en Intelligence Artificielle et Multimédia</h3>
+                        <p class="edu-school"><i class="fas fa-university"></i> Université de Batna 2, Moustafa Benboulaïd</p>
+                        <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Batna, Algérie</p>
+                    </div>
+                </div>
+                <div class="education-card animate-on-scroll">
+                    <div class="edu-year">2018 — 2021</div>
+                    <div class="edu-content">
+                        <h3>Licence en Informatique</h3>
+                        <p class="edu-school"><i class="fas fa-university"></i> Université de Batna 2, Moustafa Benboulaïd</p>
+                        <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Batna, Algérie</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-paper-plane"></i> Échangeons</span>
+                <h2 class="section-title">Me Contacter</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <p class="contact-intro">
+                        Je suis actuellement à la recherche d'un <strong>CDI à partir de septembre 2026</strong>. 
+                        N'hésitez pas à me contacter pour discuter d'opportunités !
+                    </p>
+                    <div class="contact-cards">
+                        <a href="mailto:yahiabeyamani@gmail.com" class="contact-card" id="contact-email">
+                            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span class="contact-card-label">Email</span>
+                                <span class="contact-card-value">yahiabeyamani@gmail.com</span>
+                            </div>
+                            <i class="fas fa-arrow-right contact-arrow"></i>
+                        </a>
+                        <a href="tel:+33773458803" class="contact-card" id="contact-phone">
+                            <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <span class="contact-card-label">Téléphone</span>
+                                <span class="contact-card-value">+33 7 73 45 88 03</span>
+                            </div>
+                            <i class="fas fa-arrow-right contact-arrow"></i>
+                        </a>
+                        <div class="contact-card" id="contact-location">
+                            <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <span class="contact-card-label">Localisation</span>
+                                <span class="contact-card-value">Lille, France</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper animate-on-scroll">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="form-name">Nom complet</label>
+                            <input type="text" id="form-name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Email</label>
+                            <input type="email" id="form-email" placeholder="votre@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Sujet</label>
+                            <input type="text" id="form-subject" placeholder="Sujet du message" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" rows="5" placeholder="Votre message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="form-submit">
+                            <i class="fas fa-paper-plane"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>AYB<span class="logo-bracket"> /&gt;</span>
+                </div>
+                <p class="footer-text">Conçu avec <i class="fas fa-heart" style="color: #e74c3c;"></i> par Amani Yahia Bey</p>
+                <p class="footer-copy">&copy; 2026 — Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
